@@ -1,0 +1,21 @@
+Build the best soccer game you can for the make.fun bounty
+"Make the best soccer game" (best-soccer-game-20261207-1600, $100, 50
+paid places, ends Tue 8 Dec 2026 23:00 WIB).
+
+A complete, original 5-a-side arcade soccer game that runs offline in a
+desktop browser from its own files: a striped pitch with chalk markings,
+two goals with nets, two teams of five (Tasik Strikers in blue, the
+player's team, vs Cipedes Rovers in red, AI), a ball, a scoreboard and a
+match clock (00:00 to 90:00 over 2 real minutes), and a match that can
+end — kickoff countdown, goals with a celebration screen, the conceding
+team kicking off again, and a full-time win/lose/draw screen with Play
+Again.
+
+Controls: WASD / arrow keys to run, Shift to sprint, Space near the ball
+to shoot in the final third or pass upfield elsewhere, click the pitch to
+run there. Sounds synthesized with WebAudio, all art drawn in code, zero
+external requests. Mirror the structure of the point-and-click-game
+entry in the same workspace (main.ts + vendor/makefun-game.ts + game/ +
+screenshots/ + test/playwright-test.mjs + .makefun/owner.json with the
+same payout wallet). Verify with Playwright: full match end-to-end,
+0 console errors, 0 external requests, 4 real screenshots.
